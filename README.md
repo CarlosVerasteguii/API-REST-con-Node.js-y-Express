@@ -109,11 +109,11 @@ graph TD
     classDef json fill:#C7CEEA,stroke:#fff,stroke-width:2px,color:#000
     classDef part fill:#FFB7B2,stroke:#fff,stroke-width:2px,color:#000
 
-    Object(Objeto JSON { ... }):::json
-    Key1(Clave: "nombre"):::part
-    Value1(Valor: "Carlos"):::part
-    Key2(Clave: "edad"):::part
-    Value2(Valor: 30):::part
+    Object("Objeto JSON { ... }"):::json
+    Key1("Clave: nombre"):::part
+    Value1("Valor: Carlos"):::part
+    Key2("Clave: edad"):::part
+    Value2("Valor: 30"):::part
 
     Object --> Key1
     Key1 --> Value1
